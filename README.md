@@ -1,4 +1,4 @@
-# task2.1 — RNAFM RNA Fitness 零样本预测与监督训练
+# task2.2 — RNAFM RNA Fitness 零样本预测与监督训练
 
 使用 [RNAFM](https://huggingface.co/multimolecule/rnafm) 预训练模型提取 RNA 序列 embedding，对多个 RNA 适应性（fitness）数据集进行**零样本（zero-shot）预测**和**监督回归训练**，最终输出 loss 曲线与 Spearman 分数曲线可视化。
 
